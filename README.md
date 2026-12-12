@@ -21,12 +21,10 @@ The schedule describes the main themes. Some practical activities continue acros
 | 23 October 2026 | Integrating Data through Spatial Relationships | |
 | 30 October 2026 | Spatial Data Sources, OpenStreetMap and Network Analysis | [Slides](https://docs.google.com/presentation/d/e/2PACX-1vSOzuO4VBASctsQpIUxo6zH_w-GnEH8mYzKieVo7vsLFq8obJE8l9x3JTqnjj3iRzCYk5YGxxkR5yMp/pub?start=false&loop=false&delayms=3000) |
 | 6 November 2026 | From Routes to Movement and Raster Analysis | |
-| 3 December 2026 | From Analysis to Maps and Web Publishing | |
+| 3 December 2026 | From Analysis to Maps and Web Publishing | [Slides](https://docs.google.com/presentation/d/e/2PACX-1vQPm5T2sVW5PMxf3XUVgHH5Dyf0URCC3272TdQ1Us16qrxVcrT9umAc8bYKbxm7VExUuC_385mUr-_F/pub?start=false&loop=false&delayms=3000)|
 
 ## Additional slides
-
-- [Cartographic choices, thematic maps and web formats](https://docs.google.com/presentation/d/1vlsa7tRsxwf_-Gg1jHKh8QUgeKC_izPLh9F8S7mYW08/edit).
-- [Final exam project: requirements and suggested topics](https://docs.google.com/presentation/d/1COlPyOAnK_3L0R_O7n3DcZ9AD6VURVkbASiGY_46Cmo/edit).
+[Final exam project: requirements and suggested topics](https://docs.google.com/presentation/d/e/2PACX-1vQhUcKN1bBKGkkEIdEHeQ4ga6w7dVL9PCh7wkDYV3dzO168Gl0nunUNuffZdV1OIau5SmaXZgPfcFdl/pub?start=false&loop=false&delayms=3000).
 
 ## Notebooks
 
@@ -63,71 +61,15 @@ Before interpreting an output, check:
 
 For movement data, distinguish recorded observations from inferred events. For satellite comparisons, consider acquisition dates, cloud cover, spatial resolution and processing choices.
 
-## Final exam project
-
-The final assessment is an **individual project** answering a geographical research question. You may replicate an existing study in a different geographical context, using relevant literature to frame the question.
-
-Submit three connected outputs:
-
-- A **report**, as a PDF or notebook, explaining the question, data, analysis, map design, interpretation and conclusions.
-- At least one **interactive web map** that helps readers investigate the results.
-- **Code and instructions** that allow the work to be reproduced, including library versions and data access or preparation steps.
-
-Use at least two independent data sources and explain why their integration is needed. A basemap provides context; it does not count as an independent analytical source.
-
-The report should explain:
-
-- What each observation represents, the geographical and temporal coverage, missing values and other data limitations.
-- How the data were acquired, cleaned, transformed and integrated, including exclusions and unmatched records.
-- Why the chosen spatial units, indicators, methods and parameters fit the research question.
-- Whether a relevant change in scale, threshold or assumption changes the conclusions.
-- Why the maps use particular symbols, colours and class boundaries, and how they show missing or uncertain values. Compare two representations of one result and justify the final choice.
-- What the findings support, what remains uncertain and what additional evidence would be needed for stronger claims.
-
-### Suggested topics
-
-The project slides provide six starting proposals and links to data sources:
-
-1. Fuel prices and local alternatives.
-2. Public charging and territorial inequalities.
-3. Food businesses and neighbourhood inequalities.
-4. Industrial facilities and nearby communities.
-5. Access to healthcare.
-6. Visibility from streets, using terrain and surface models.
-
-**Students may propose other topics. Alternative topics must be agreed with the lecturers well before submission.** Contact us early to discuss the question, available data and planned analysis.
-
-The proposed questions leave the choice of analytical methods to the student. Select suitable methods from the course and explain their assumptions and limitations.
-
-### Use of generative AI
-
-Generative AI tools, including LLM-based chatbots, are allowed. If you use them, the written report must include a **detailed declaration specifying exactly how they were used and for which purposes**.
-
-Identify the tools, the tasks and the affected parts of the work. Explain what you retained, changed or rejected, and how you checked the code, extracted data, claims and references. You remain responsible for understanding and verifying the submitted work.
-
-## Publishing a map or dashboard
-
-The publishing exercise takes an analysis from a notebook to a static web page. The notebook generates the HTML and supporting files; GitHub Pages serves them without running Python.
-
-For a project organised with a `docs/` folder:
-
-1. Generate `docs/index.html` and any relative data or asset files from the notebook.
-2. Upload the complete `docs/` folder to your project repository, preserving its internal paths.
-3. Open **Settings → Pages → Deploy from a branch**.
-4. Select **main** and **/docs**, then save.
-5. Open the URL GitHub provides after deployment and check the exported page and its interactions.
-
-To update the site, rerun the analysis and export, then commit the regenerated files. Interactive dashboards must export the required browser-side behaviour; Python callbacks need a running Python service and do not execute on GitHub Pages.
-
-[GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Repository contents
 
 - [`code/`](code/) - teaching notebooks.
 - [`data/`](data/) - datasets and supporting files used in the exercises.
-- [`data/raster_2024_2026/`](data/raster_2024_2026/) - raster data and metadata for the satellite examples.
 
-The year in the repository name identifies the course edition. Individual datasets may refer to different observation periods.
+The year in the repository name identifies the course edition. 
+
+Individual datasets may refer to different observation periods.
 
 ## Data sources and documentation
 
